@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn dependency:resolve -q)",
+      "Bash(curl -s http://localhost:8081/health)",
+      "Bash(curl -s -X POST http://localhost:8081/analyze -H 'Content-Type: application/json' -d '{\"id\":\"t1\",\"moves\":[],\"analyzeTurns\":[0],\"maxVisits\":100}')",
+      "Bash(katago analysis *)",
+      "Read(//Users/caixinyun/.katago/**)",
+      "Bash(katago genconfig *)",
+      "Bash(sort find *)",
+      "Bash(docker run *)",
+      "Bash(flutter analyze *)",
+      "Bash(export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home)",
+      "Bash(mvn compile *)",
+      "Bash(export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home nohup mvn spring-boot:run -Dmaven.wagon.http.ssl.insecure=true 2)",
+      "Bash(echo \"started pid $!\" sleep 15 curl -s http://localhost:8080/api/games)",
+      "Bash(docker exec *)",
+      "Bash(docker stop *)",
+      "Bash(docker rm *)",
+      "Bash(nohup mvn *)",
+      "Bash(echo \"started pid $!\")",
+      "Bash(curl -s http://localhost:8080/api/games)",
+      "Bash(curl -s -X POST http://localhost:8080/api/games -H 'Content-Type: application/json' -d '{\"blackPlayer\":\"human\",\"whitePlayer\":\"katago\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(lsof -ti:8080)",
+      "Bash(xargs ps *)",
+      "Bash(kill 69526)",
+      "Bash(mvn clean *)",
+      "Bash(mvn -f /Users/caixinyun/Workspace/ai-gobang/server/pom.xml clean compile -Dmaven.wagon.http.ssl.insecure=true)",
+      "Bash(mvn -f /Users/caixinyun/Workspace/ai-gobang/server/pom.xml spring-boot:run -Dmaven.wagon.http.ssl.insecure=true)",
+      "Bash(curl -s -X POST http://localhost:8080/api/analyze/position -H 'Content-Type: application/json' -d '{\"gameId\":\"9d55e03e-7daa-4672-9c20-1a0302464898\"}')",
+      "Bash(curl -s -X POST http://localhost:8080/api/teaching/hint -H 'Content-Type: application/json' -d '{\"gameId\":\"9d55e03e-7daa-4672-9c20-1a0302464898\"}')",
+      "Bash(flutter run *)",
+      "Bash(kill 32135)"
+    ]
+  }
+}

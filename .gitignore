@@ -1,0 +1,42 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.local
+*.local.yml
+*.local.yaml
+
+# Flutter / Dart
+client/.dart_tool/
+client/.flutter-plugins
+client/.flutter-plugins-dependencies
+client/.packages
+client/.pub-cache/
+client/.pub/
+client/build/
+client/ios/Pods/
+client/ios/.symlinks/
+client/macos/Pods/
+client/android/.gradle/
+client/android/local.properties
+
+# Java / Maven
+server/target/
+server/.mvn/wrapper/maven-wrapper.jar
+server/HELP.md
+server/*.log
+
+# Go
+katago-gateway/*.exe
+katago-gateway/*.dll
+katago-gateway/*.so
+katago-gateway/*.dylib
+katago-gateway/*.test
+katago-gateway/*.out

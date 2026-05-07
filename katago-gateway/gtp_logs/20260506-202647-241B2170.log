@@ -1,0 +1,236 @@
+2026-05-06 20:26:47+0800: Running with following config:
+allowResignation = true
+friendlyPassOk = true
+hasButton = false
+koRule = SIMPLE
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+multiStoneSuicideLegal = false
+nnCacheSizePowerOfTwo = 20
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 16
+numAnalysisThreads = 10
+numSearchThreads = 10
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+scoringRule = AREA
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+taxRule = NONE
+whiteHandicapBonus = N
+
+2026-05-06 20:26:47+0800: Analysis Engine starting...
+2026-05-06 20:26:47+0800: KataGo v1.16.4
+2026-05-06 20:26:47+0800: nnRandSeed0 = 6040896436064088285
+2026-05-06 20:26:47+0800: After dedups: nnModelFile0 = /Users/caixinyun/.katago/default_model.bin.gz useFP16 auto useNHWC auto
+2026-05-06 20:26:47+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-06 20:26:48+0800: Note: nnMaxBatchSize * number of GPUs (64) is smaller than numSearchThreads * numAnalysisThreads (100)
+2026-05-06 20:26:48+0800: The number of simultaneous threads that might query the GPU could be larger than the batch size that the GPU will handle at once.
+2026-05-06 20:26:48+0800: It may improve performance to increase nnMaxBatchSize, unless you are constrained on GPU memory.
+2026-05-06 20:26:48+0800: --------------
+2026-05-06 20:26:48+0800: WARNING: Config had unused keys! You may have a typo, an option you specified is being unused from /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'allowResignation' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'friendlyPassOk' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'hasButton' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'koRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'logAllGTPCommunication' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'logSearchInfoForChosenMove' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'multiStoneSuicideLegal' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'ponderingEnabled' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'resignConsecTurns' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'resignThreshold' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'scoringRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'searchFactorWhenWinning' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'searchFactorWhenWinningThreshold' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'taxRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: WARNING: Unused key 'whiteHandicapBonus' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: --------------
+2026-05-06 20:26:48+0800: Loaded config /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:48+0800: Loaded model /Users/caixinyun/.katago/default_model.bin.gz
+2026-05-06 20:26:48+0800: Analyzing up to 10 positions at a time in parallel
+2026-05-06 20:26:48+0800: Started, ready to begin handling requests
+2026-05-06 20:27:02+0800: MoveNum: 0 HASH: CDCBC1F514D7E680FACD226074256633
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . . . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Root visits: 109
+New playouts: 109
+NN rows: 109
+NN batches: 23
+NN avg batch size: 4.73913
+PV: Q16 D4 D16 Q4
+Tree:
+: T -26.40c W -25.23c S  -0.93c ( -2.0 L  -1.2) N     109  --  Q16 D4 D16 Q4
+---Black(^)---
+Q16 : T -21.55c W -20.77c S  -0.41c ( -1.4 L  -0.8) LCB  -26.57c P 10.26% WF  12.2 PSV      12 N      12  --  Q16 D4 D16 Q4
+R16 : T -22.51c W -21.61c S  -0.49c ( -1.5 L  -0.9) LCB  -27.60c P  6.16% WF  12.1 PSV       5 N      12  --  R16 D16 Q4 D4 P16
+Q15 : T -23.18c W -22.47c S  -0.65c ( -1.7 L  -1.0) LCB  -28.68c P  1.11% WF  11.5 PSV       0 N      12  --  Q15 Q4 D16 D4 Q17
+R15 : T -24.33c W -23.25c S  -0.69c ( -1.7 L  -1.0) LCB  -31.57c P  0.23% WF   9.2 PSV       0 N      10  --  R15 D16 Q4 D4 Q17
+R17 : T -24.92c W -24.01c S  -0.75c ( -1.8 L  -1.0) LCB  -33.90c P  0.35% WF   7.8 PSV       0 N       9  --  R17 Q4 D16 D4
+Q14 : T -27.99c W -26.53c S  -1.15c ( -2.2 L  -1.3) LCB  -47.54c P  0.03% WF   4.5 PSV       0 N       6  --  Q14 Q16 Q4 D4
+R14 : T -25.88c W -24.63c S  -0.91c ( -2.0 L  -1.2) LCB  -54.29c P  0.05% WF   4.2 PSV       0 N       5  --  R14 R16 Q16
+Q11 : T -30.67c W -28.84c S  -1.31c ( -2.4 L  -1.5) LCB  -58.83c P  0.03% WF   3.2 PSV       0 N       5  --  Q11 Q17 Q4
+Q10 : T -28.94c W -27.66c S  -1.28c ( -2.4 L  -1.5) LCB -102.98c P  0.03% WF   2.1 PSV       0 N       3  --  Q10 Q16
+Q12 : T -29.62c W -28.27c S  -1.35c ( -2.5 L  -1.5) LCB -103.45c P  0.02% WF   2.1 PSV       0 N       3  --  Q12 Q16
+
+2026-05-07 09:39:14+0800: MoveNum: 1 HASH: F19857B2A2B00E3CA2C67ECEB0719FCA
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . . . . . . . . . . . . . . X1. .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Root visits: 509
+New playouts: 509
+NN rows: 500
+NN batches: 102
+NN avg batch size: 4.90196
+PV: D4 D16 Q16 R17 R16 Q17 O17 P17 P16
+Tree:
+: T  19.38c W  19.40c S   0.39c ( +1.3 L  +0.7) N     509  --  D4 D16 Q16 R17 R16 Q17 O17
+---White(^)---
+D4  : T  21.50c W  21.22c S   0.58c ( +1.5 L  +0.8) LCB   20.51c P 28.90% WF  81.0 PSV     417 N      80  --  D4 D16 Q16 R17 R16 Q17 O17 P17
+Q16 : T  19.69c W  19.71c S   0.41c ( +1.3 L  +0.7) LCB   18.75c P 33.29% WF  95.8 PSV      96 N      96  --  Q16 D4 D16 C17 D17 C16 D15 B14
+D16 : T  19.83c W  19.79c S   0.45c ( +1.4 L  +0.7) LCB   18.80c P 19.11% WF  92.2 PSV      59 N      94  --  D16 D4 R16 C17 D17 C16 D15 B14
+D3  : T  19.36c W  19.45c S   0.37c ( +1.3 L  +0.7) LCB   17.89c P  3.53% WF  43.7 PSV       8 N      45  --  D3 D16 Q16 R17 R16 Q17 O17 O18
+R16 : T  18.34c W  18.55c S   0.30c ( +1.2 L  +0.6) LCB   16.77c P  3.33% WF  33.5 PSV       6 N      35  --  R16 D4 C16 P17 F17 Q14
+D17 : T  18.15c W  18.33c S   0.30c ( +1.2 L  +0.6) LCB   16.38c P  2.45% WF  32.9 PSV       4 N      35  --  D17 D4 Q16 C15 F16 R17 R16 Q17
+C4  : T  18.37c W  18.35c S   0.27c ( +1.2 L  +0.6) LCB   16.86c P  2.20% WF  31.5 PSV       4 N      33  --  C4 Q16 D16 E3 P3 D5
+Q17 : T  18.28c W  18.64c S   0.28c ( +1.2 L  +0.6) LCB   16.82c P  2.06% WF  35.1 PSV       3 N      37  --  Q17 D4 D16 R15 P16 C17 D17 C16
+C16 : T  18.87c W  18.81c S   0.33c ( +1.2 L  +0.7) LCB   17.36c P  1.82% WF  33.1 PSV       3 N      34  --  C16 Q16 D4 E17 P3 D15 C15
+R17 : T  15.40c W  15.86c S   0.04c ( +0.9 L  +0.4) LCB    6.44c P  0.34% WF   7.5 PSV       0 N       9  --  R17 D4 D16 C17 D17
+
+2026-05-07 11:08:43+0800: MoveNum: 0 HASH: CDCBC1F514D7E680FACD226074256633
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . . . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Root visits: 509
+New playouts: 509
+NN rows: 845
+NN batches: 172
+NN avg batch size: 4.91279
+PV: Q16 D4 Q4 D16 C3 C4 D3 E4
+Tree:
+: T -22.40c W -22.21c S  -0.61c ( -1.6 L  -0.9) N     509  --  Q16 D4 Q4 D16 C3 C4 D3
+---Black(^)---
+Q16 : T -18.34c W -18.77c S  -0.24c ( -1.2 L  -0.7) LCB  -19.33c P 10.26% WF 135.0 PSV     132 N     132  --  Q16 D4 Q4 D16 C3 C4 D3 E4
+R16 : T -20.57c W -20.74c S  -0.44c ( -1.4 L  -0.8) LCB  -21.52c P  6.16% WF 108.7 PSV      18 N     108  --  R16 D16 Q4 D4 P16 R3 Q3 R4
+Q15 : T -22.65c W -22.29c S  -0.64c ( -1.7 L  -0.9) LCB  -23.78c P  1.11% WF  62.1 PSV       1 N      70  --  Q15 D16 Q4 D4 Q17 R3 R4 Q3
+R15 : T -24.22c W -23.70c S  -0.77c ( -1.8 L  -1.0) LCB  -25.17c P  0.23% WF  37.2 PSV       0 N      46  --  R15 D16 Q4 D4 Q17 R3 R4
+R17 : T -25.04c W -24.48c S  -0.79c ( -1.8 L  -1.1) LCB  -26.48c P  0.35% WF  31.5 PSV       0 N      40  --  R17 D16 Q4 D4 C3
+R14 : T -28.16c W -26.47c S  -1.07c ( -2.1 L  -1.2) LCB  -32.50c P  0.05% WF  10.8 PSV       0 N      17  --  R14 R16 Q16 Q17 P17
+Q14 : T -28.10c W -27.19c S  -1.18c ( -2.3 L  -1.3) LCB  -31.52c P  0.03% WF   9.7 PSV       0 N      15  --  Q14 Q16 Q4 D16 D4 O16
+R12 : T -31.29c W -29.87c S  -1.38c ( -2.5 L  -1.5) LCB  -38.79c P  0.02% WF   5.5 PSV       0 N      10  --  R12 Q17 Q4 D4 D16
+R13 : T -31.20c W -30.00c S  -1.40c ( -2.5 L  -1.5) LCB  -42.50c P  0.03% WF   4.5 PSV       0 N       8  --  R13 Q17 Q4 D4 D16
+Q11 : T -30.18c W -28.45c S  -1.30c ( -2.4 L  -1.5) LCB  -50.11c P  0.03% WF   3.7 PSV       0 N       6  --  Q11 Q17 Q4
+
+2026-05-07 11:08:45+0800: MoveNum: 0 HASH: CDCBC1F514D7E680FACD226074256633
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . . . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Root visits: 308
+New playouts: 308
+NN rows: 849
+NN batches: 174
+NN avg batch size: 4.87931
+PV: Q16 D16 D4 Q4 R3 Q3 R4 R6
+Tree:
+: T -22.50c W -22.21c S  -0.59c ( -1.6 L  -0.9) N     308  --  Q16 D16 D4 Q4 R3 Q3 R4
+---Black(^)---
+Q16 : T -18.86c W -19.06c S  -0.26c ( -1.2 L  -0.7) LCB  -20.17c P 10.26% WF  88.6 PSV      87 N      86  --  Q16 D16 D4 Q4 R3 Q3 R4 R6
+R16 : T -21.06c W -21.13c S  -0.46c ( -1.5 L  -0.8) LCB  -22.00c P  6.16% WF  73.3 PSV      12 N      73  --  R16 D16 Q4 D4 P16 R3 Q3 R4
+Q15 : T -22.44c W -22.25c S  -0.61c ( -1.6 L  -0.9) LCB  -23.81c P  1.11% WF  33.6 PSV       1 N      36  --  Q15 D16 Q4 D4 Q17 R3
+R17 : T -25.15c W -24.32c S  -0.76c ( -1.8 L  -1.1) LCB  -26.52c P  0.35% WF  25.6 PSV       0 N      33  --  R17 D16 Q4 D4 C3
+R15 : T -24.87c W -24.01c S  -0.81c ( -1.9 L  -1.1) LCB  -27.21c P  0.23% WF  16.3 PSV       0 N      20  --  R15 Q4 D16 D4 Q17 C17
+R14 : T -27.32c W -25.62c S  -1.02c ( -2.1 L  -1.2) LCB  -37.22c P  0.05% WF   6.2 PSV       0 N       9  --  R14 R16 Q4 P16
+Q14 : T -28.34c W -26.77c S  -1.15c ( -2.2 L  -1.3) LCB  -56.21c P  0.03% WF   3.4 PSV       0 N       5  --  Q14 Q16 Q4 D16
+Q10 : T -31.87c W -29.45c S  -1.41c ( -2.5 L  -1.6) LCB  -75.40c P  0.03% WF   2.3 PSV       0 N       4  --  Q10 Q16 R4
+Q11 : T -31.61c W -29.64c S  -1.33c ( -2.4 L  -1.5) LCB  -74.55c P  0.03% WF   2.3 PSV       0 N       4  --  Q11 Q17 Q4
+R12 : T -31.41c W -29.61c S  -1.32c ( -2.4 L  -1.5) LCB -105.24c P  0.02% WF   1.8 PSV       0 N       3  --  R12 Q17 Q4
+
+2026-05-07 11:19:22+0800: /Users/caixinyun/.katago/default_model.bin.gz
+2026-05-07 11:19:22+0800: NN rows: 849
+2026-05-07 11:19:22+0800: NN batches: 174
+2026-05-07 11:19:22+0800: NN avg batch size: 4.87931
+2026-05-07 11:19:22+0800: GPU -1 finishing, processed 849 rows 174 batches
+2026-05-07 11:19:22+0800: All cleaned up, quitting

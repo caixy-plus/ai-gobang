@@ -1,0 +1,58 @@
+2026-05-06 20:26:18+0800: Running with following config:
+allowResignation = true
+friendlyPassOk = true
+hasButton = false
+koRule = SIMPLE
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+multiStoneSuicideLegal = false
+nnCacheSizePowerOfTwo = 20
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 16
+numAnalysisThreads = 10
+numSearchThreads = 10
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+scoringRule = AREA
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+taxRule = NONE
+whiteHandicapBonus = N
+
+2026-05-06 20:26:18+0800: Analysis Engine starting...
+2026-05-06 20:26:18+0800: KataGo v1.16.4
+2026-05-06 20:26:18+0800: nnRandSeed0 = 3844006709501695965
+2026-05-06 20:26:18+0800: After dedups: nnModelFile0 = /Users/caixinyun/.katago/default_model.bin.gz useFP16 auto useNHWC auto
+2026-05-06 20:26:18+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-06 20:26:18+0800: Note: nnMaxBatchSize * number of GPUs (64) is smaller than numSearchThreads * numAnalysisThreads (100)
+2026-05-06 20:26:18+0800: The number of simultaneous threads that might query the GPU could be larger than the batch size that the GPU will handle at once.
+2026-05-06 20:26:18+0800: It may improve performance to increase nnMaxBatchSize, unless you are constrained on GPU memory.
+2026-05-06 20:26:18+0800: --------------
+2026-05-06 20:26:18+0800: WARNING: Config had unused keys! You may have a typo, an option you specified is being unused from /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'allowResignation' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'friendlyPassOk' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'hasButton' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'koRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'logAllGTPCommunication' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'logSearchInfoForChosenMove' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'multiStoneSuicideLegal' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'ponderingEnabled' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'resignConsecTurns' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'resignThreshold' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'scoringRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'searchFactorWhenWinning' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'searchFactorWhenWinningThreshold' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'taxRule' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: WARNING: Unused key 'whiteHandicapBonus' in /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: --------------
+2026-05-06 20:26:18+0800: Loaded config /Users/caixinyun/.katago/default_gtp.cfg
+2026-05-06 20:26:18+0800: Loaded model /Users/caixinyun/.katago/default_model.bin.gz
+2026-05-06 20:26:18+0800: Analyzing up to 10 positions at a time in parallel
+2026-05-06 20:26:18+0800: Started, ready to begin handling requests
